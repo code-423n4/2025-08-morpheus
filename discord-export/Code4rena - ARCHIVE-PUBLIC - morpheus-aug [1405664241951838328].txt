@@ -1,0 +1,141 @@
+==============================================================
+Guild: Code4rena
+Channel: ARCHIVE-PUBLIC / morpheus-aug
+==============================================================
+
+[08/14/2025 21:29] itsmetechjay (pinned)
+👋 Hello and welcome to the $20,000 in USDC **Morpheus **audit channel!
+
+📆 Audit opens Friday, 15 August 2025 20:00 (20:00 UTC) and runs through Monday, 25 August 2025 20:00 (20:00 UTC) (10 days).
+
+**❗A coded, runnable PoC is required for all High/Medium submissions to this audit.**
+- The audit repo includes a basic PoC template to run the test suite.
+- PoCs **must** use the test suite provided in the audit repo.
+- Your submission will be marked as `Insufficient` if the POC is not runnable and working with the provided test suite.
+- Exception: PoC is optional (though recommended) for wardens with signal ≥ 0.68
+
+ℹ️  This audit includes **deployed code,** and Code4rena's [live code rules](https://docs.code4rena.com/competitions/live-code-rules) will be in effect. 
+
+We'll be posting relevant links, documentation, etc. here, so if you intend to participate in this audit, consider enabling notifications for this channel. 🐺 ⏰
+
+Join the audit: https://code4rena.com/audits/2025-08-morpheus
+
+
+[08/14/2025 21:31] itsmetechjay
+Pinned a message.
+
+
+[08/15/2025 20:02] itsmetechjay (pinned)
+🔎 **Got audit-related questions? Here's your roadmap** 
+
+**The sponsor team will not be available for Q&A.  **
+
+Please use the two resources below to find the information you need:
+
+1. **Review project documentation** in the audit repo. [Join the audit](https://code4rena.com/audits/2025-08-morpheus) for access.
+2. Use **🤖 Docs Wolf,** C4's documentation bot assistant. Open a private thread, tag `@Docs Wolf`, and ask your question. The bot will make its best attempt to answer based on the codebase and documentation, and link you to relevant resources.  *This will be available within 24 hours of launch.*
+
+Happy hunting!
+
+{Reactions}
+🔥 (4) 
+
+[08/15/2025 20:03] itsmetechjay
+Pinned a message.
+
+
+[08/16/2025 02:11] itsmetechjay
+ℹ️ Docs Wolf is now available for you to use.
+
+{Reactions}
+👍 (7) 
+
+[08/18/2025 13:06] itsmetechjay
+ℹ️ PoC requirements for this audit.: 
+- It is preferable to submit your PoC in Hardhat, using the test suite provided in the audit repo. 
+- Foundry PoCs will only be accepted if you provide instructions to run it **within the existing test suite.**
+- Please check your formatting to ensure that it runs properly.
+
+{Reactions}
+💯 (4) 
+
+[08/18/2025 13:16] itsmetechjay
+ℹ️ There were concerns raised about the SLOC listed in the audit repo README. The scout has reviewed and confirmed that the numbers are correct for nSLOC.
+
+{Reactions}
+🧐 (8) ❓ (18) 👀 (2) 
+
+[08/25/2025 20:02] C4
+**🚨 AUDIT ALERT**
+
+@🐺Wardens The **Morpheus** audit is now closed! Huge thanks to everyone who participated 🔍, whether you submitted a finding or not.
+
+What's next: The sponsor team and judge will review the findings over the next couple of weeks. Progress through the judging, awarding, and reporting phases can be tracked via [the audit page](https://code4rena.com/audits/2025-08-morpheus).
+
+
+[09/11/2025 16:23] itsmetechjay
+🤑 🎉  Awards for **Morpheus**:
+
+$10,517.53 USDC » @KlosMitSoss
+$3,003.95 USDC » @ZanyBonzy
+$2,305.65 USDC » @anchabadze
+$331.58 USDC » @0xrex
+$221.05 USDC » @K42 Ψ
+$147.37 USDC » PolarizedLight (@ChaseTheLight and @Auditor-Nate)
+$84.24 USDC » @newspace
+$82.26 USDC » @Olugbenga
+$82.26 USDC » @0xDemon
+$82.26 USDC » @Yaneca_b
+$75.65 USDC » @Ivcho332
+$75.65 USDC » @Utsav
+$75.65 USDC » @mishoko
+$75.65 USDC » @SOPROBRO
+$75.65 USDC » @mrMorningstar
+$75.65 USDC » @falcurity
+$75.65 USDC » @Avalance
+$6.61 USDC » @0xgh000st
+$6.61 USDC » @Ravin
+$6.61 USDC » @natachi
+$6.61 USDC » @edger
+$6.61 USDC » @vesko210
+$6.61 USDC » @rashmor
+$6.61 USDC » @hrmneffdii
+$6.61 USDC » @Ironsidesec
+$6.61 USDC » @queen
+$6.61 USDC » @0xSlowbug
+$6.61 USDC » @dimah7
+$6.61 USDC » @boredpukar
+$6.61 USDC » 0xVI (@p4y4b13 and @0xG0P1)
+$6.61 USDC » @ZeroEx
+$6.61 USDC » @0x0
+$6.61 USDC » @dimulski
+$6.61 USDC » @Oxchsyston
+
+🏁 Findings summary
+--------------------------------------—
+0 High risk findings
+4 Med risk findings
+1109 wardens participated
+
+Top Hunter: KlosMitSoss
+Top Gatherer: KlosMitSoss
+Top QA report: 0xrex
+
+Awards will be distributed on Ethereum within the next week. Congratulations all!  💸 💸 💸
+
+⚠️ Awardees, be sure to [complete your tax reporting info](https://docs.code4rena.com/awarding/incentive-model-and-awards/awarding-process#tax-information-for-code4rena-contributors-wardens-judges-etc) if you haven't already. This must be completed within 30 days (i.e. before Saturday, 11 October 2025) to receive your award distribution for this audit.
+
+{Reactions}
+🚀 (9) 🔥 (10) 👽 (3) 
+
+[12/03/2025 21:00] C4
+ℹ️ This channel is pending archive.   As a result, any private threads will be permanently deleted 12/12/2025 15:00. Please make sure to grab anything you might need before then.
+
+
+[12/11/2025 16:18] C4
+ℹ️ Reminder: this channel will be deleted after 24 hours.
+
+
+==============================================================
+Exported 11 message(s)
+==============================================================
